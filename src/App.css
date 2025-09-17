@@ -1,0 +1,27 @@
+.iconButton{
+  transition: all 0.2 !important; 
+  height: 45px;
+}
+
+.iconButton:hover{
+
+  background-color: rgb(228, 218, 218) !important;
+  box-shadow: 0 7px  7px  rgba(0, 0, 0, 0.4);
+}
+
+.card:hover{
+  padding-bottom: 20px;
+  padding-top: 20px;
+  box-shadow: 0 7px  7px  rgba(0, 0, 0, 0.4);
+
+}
+.card{
+    transition: all 1 !important;
+
+}
+
+/* custom fonts*/
+@font-face{
+  font-family: A;
+  src:url(/fonts/EduNSWACTCursive-Medium.ttf)
+}
