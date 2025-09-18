@@ -45,7 +45,7 @@ export default function reducer(currentTodos, action) {
     }
     case "get":{
   const storageTodos = JSON.parse(
-    localStorage.getItem("Todos") || []
+    localStorage.getItem("Todos") || "[]"
   )
   return storageTodos
     }
